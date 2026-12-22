@@ -1,0 +1,16 @@
+org.lab
+fn|SHELL lang ru
+fn|SHELL lang et
+fn|SHELL lang en
+fn@500|
+fn+f5@20|F5
+ctrl+right|SHELL workspace 0->1
+ctrl+left|SHELL workspace 1->0
+cmd+space|SHELL overview
+cmd+h|SHELL minimize
+cmd+tab|SHELL switcher
+cmd+grave|SHELL switcher
+cmd+shift+4|SHELL screenshot-ui
+cmd+ctrl+q|SHELL lock
+cmd+ctrl+f|fullscreen=true
+cmd+opt+f|fullscreen=false

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.mac-keyboard" path="/org/gnome/shell/extensions/mac-keyboard/">
+    <key name="language-key" type="b"><default>true</default><summary>Tap Fn to switch the language</summary></key>
+    <key name="language-popup" type="b"><default>true</default><summary>Show the language popup</summary></key>
+    <key name="command-key" type="b"><default>true</default><summary>Mac-style Cmd shortcuts</summary></key>
+    <key name="option-words" type="b"><default>true</default><summary>Option moves the cursor by word</summary></key>
+    <key name="control-arrows" type="b"><default>true</default><summary>Ctrl with the arrow keys switches workspaces</summary></key>
+    <key name="terminals" type="as">
+      <default>['org.gnome.Ptyxis', 'org.gnome.Console', 'org.gnome.Terminal', 'gnome-terminal-server', 'kitty', 'Alacritty', 'com.mitchellh.ghostty', 'org.wezfurlong.wezterm', 'foot']</default>
+      <summary>Window classes where Cmd acts as Ctrl+Shift</summary>
+    </key>
+  </schema>
+</schemalist>

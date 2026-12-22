@@ -1,0 +1,10 @@
+{
+  "uuid": "mac-keyboard@kloploid.github.io",
+  "name": "Mac-style Keyboard",
+  "description": "Mac-style keyboard shortcuts without root or a background daemon: Cmd for copy, paste and window switching, a tap of Fn (the globe key) to change the language, Option and Cmd with the arrow keys.",
+  "shell-version": ["51"],
+  "session-modes": ["user", "unlock-dialog"],
+  "settings-schema": "org.gnome.shell.extensions.mac-keyboard",
+  "url": "https://github.com/kloploid/gnome-mac-keyboard",
+  "version-name": "1.0.0"
+}

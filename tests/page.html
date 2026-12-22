@@ -1,0 +1,7 @@
+<!doctype html><title>lab</title><textarea id=t rows=5 cols=60>one two three
+four five six</textarea><script>
+let n=0; const say=s=>document.title='lab '+(++n)+' '+s; t.focus(); t.setSelectionRange(27,27);
+addEventListener('keydown',e=>{ if(['Control','Shift','Alt','AltGraph','Unidentified'].includes(e.key))return;
+ const m=(e.ctrlKey?'Ctrl+':'')+(e.shiftKey?'Shift+':'')+(e.altKey?'Alt+':'')+(e.metaKey?'Meta+':'')+(e.getModifierState('AltGraph')?'AltGr+':'');
+ setTimeout(()=>say(`${m}${e.key} pos=${t.selectionStart}-${t.selectionEnd} len=${t.value.length}`),40)});
+</script>

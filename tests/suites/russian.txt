@@ -1,0 +1,7 @@
+org.gnome.Ptyxis
+cmd+c|Shift+Control+C
+cmd+v|Shift+Control+V
+opt+left|Control+Left | cursor 24 sel False
+cmd+left|Home | cursor 14 sel False
+cmd+space|SHELL overview
+cmd+m|SHELL minimize

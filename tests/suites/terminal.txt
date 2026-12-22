@@ -1,0 +1,11 @@
+org.gnome.Ptyxis
+cmd+c|Shift+Control+C
+cmd+v|Shift+Control+V
+cmd+t|Shift+Control+T
+cmd+w|Shift+Control+W
+cmd+z|
+cmd+d|
+ctrl+c|Control+c
+ctrl+w|Control+w
+opt+backspace|Alt+BackSpace
+cmd+backspace|Control+u

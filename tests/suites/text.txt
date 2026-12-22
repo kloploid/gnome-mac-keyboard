@@ -1,0 +1,16 @@
+org.lab
+a|a | text 'one two three\nfour five sixa' | cursor 28 sel False
+cmd+left|Home | cursor 14 sel False
+cmd+right|End | cursor 28 sel False
+opt+left|Control+Left | cursor 24 sel False
+opt+shift+left|Shift+Control+Left | cursor 19 sel True
+cmd+right|End | cursor 28 sel False
+opt+backspace|Control+BackSpace | text 'one two three\nfour five ' | cursor 24 sel False
+cmd+backspace|text 'one two three\n' | cursor 14 sel False
+cmd+up|Control+Home | cursor 0 sel False
+opt+right|Control+Right | cursor 3 sel False
+cmd+shift+down|Shift+Control+End | cursor 14 sel True
+cmd+a|Control+a | cursor 0 sel True
+rcmd+c|Control+c
+cmd+opt+l|Control+Alt+l
+ctrl+c|Control+c
